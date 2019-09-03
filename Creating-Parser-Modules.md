@@ -1,6 +1,6 @@
 # Introduction: <br><br>It's all about the arguments...and reusing them to build an interface
 
-`parsuite` is just a simple script that pulls arguments and attributes from a module file and integrates them into a central interface file (`parsuite.py`). I used the `argparse` module to avoid having to create a new cli because lazy sauce.
+`parsuite` is just a simple script that pulls arguments and attributes from a module file and integrates them into a central interface (`parsuite.py`). I used the `argparse` module to avoid having to create a new cli because lazy sauce.
 
 To make this work, I created a basic class (`parsuite.core.argument.Argument`) to represent an `argparse` argument since an `argparse` argument is bound to a `Argparse.parser` object -- which I didn't want to recreate each time for a parser module. Each of the arguments in a module are unpacked from an array named `args` and added to an `Argparse.parser` object by `parsuite.py` at runtime _after a module has been selected_.
 
