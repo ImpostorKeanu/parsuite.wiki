@@ -1,4 +1,6 @@
-# Introduction: <br><br>It's all about the arguments...and reusing them to build an interface
+# Introduction
+
+**It's all about the arguments...and reusing them to build an interface**
 
 `parsuite` is just a simple script that pulls arguments and attributes from a module file and integrates them into a central interface (`parsuite.py`). I used the `argparse` module to avoid having to create a new cli because lazy sauce.
 
