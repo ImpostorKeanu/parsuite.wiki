@@ -1,12 +1,10 @@
 # Brief Description of the Abstraction Layers
 
 Parsuite has several "abstraction" modules that translate
-input files that make dealing with output more natural by
-generating Python objects from XML elements. These can be
-imported directly into parsuite modules. Though the
+input files from XML elements to Python objects. Though the
 documentation is currently lacking, the code itself is 
 self-explanatory and the `xml_dumper` module should provide
-an example on usage.
+a practical example on usage.
 
 Four abstraction modules are currently available:
 
